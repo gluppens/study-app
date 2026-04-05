@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+button {
+  @apply rounded border border-slate-300 bg-white px-2 py-1 text-sm;
+}
+
+input, textarea, select {
+  @apply w-full rounded border border-slate-300 bg-white px-2 py-1 text-sm;
+}

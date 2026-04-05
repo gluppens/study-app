@@ -1,0 +1,15 @@
+{
+  "name": "study-app",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:1-22-bullseye",
+  "postCreateCommand": "corepack enable && pnpm install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bradlc.vscode-tailwindcss",
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  },
+  "forwardPorts": [3000]
+}
